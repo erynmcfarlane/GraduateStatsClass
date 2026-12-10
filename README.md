@@ -67,7 +67,7 @@ Classes I'm considering including:
 - 10% attendance and attempts, where code is written in 5/6 of the first lectures. Just need to hand 5 things in to get full marks. They don't need to work, you just need to show good faith effort!
 - 25% summarize a published paper, simulate data (and justify the simulations) to match the data as have been describe, write analyses in R to analyze the data as has been described (possibly done in a group?) - due at end of week 7, where week 7 is a work period
 - 5% attendance at graduate student seminars and asking or writing me stats questions pertinent to the talk
-- 60% registered report with a short (2pg) introduction, methods, and specific statistical methods to match a project in the student's thesis. Possibly following [Nature Ecology Evolution](https://www.nature.com/natecolevol/submission-guidelines/registeredreports), or [Ecology and Evolution](https://onlinelibrary.wiley.com/page/journal/20457758/homepage/registeredreports.html) guidelines. 
+- 60% registered report with a short (2pg) introduction, methods, and specific statistical methods to match a project in the student's thesis. 
  - this will be broken down into:
     1) draft experimental methods for feedback (10%) - week 4
     2) draft of statistical methods with proposed simulations and methods for feedback (10%) - week 8
