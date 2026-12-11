@@ -1,4 +1,4 @@
-# Research Paper Methods Simulation and Data Analysis - worth 30% - Due week 8 (March 5)
+# Research Paper Methods Simulation and Data Analysis - worth 25% - Due week 8 (March 5)
 
 Objective: This assignment aims to deepen your understanding of research methodologies and statistical analysis by reading a published scientific paper, summarizing the methods and statistical techniques, simulating data according to your interpretation of the methods, and analyzing the simulated data using appropriate statistical techniques.
 
