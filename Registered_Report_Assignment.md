@@ -1,4 +1,4 @@
-This is the summative assessment for Biol 5081 (Fall 2025). This has been taken from [Ecology and Evolution](https://onlinelibrary.wiley.com/page/journal/20457758/homepage/registeredreports.html) and edited for our purposes
+This is the summative assessment for Biol 5081 (Winter 2027). This has been taken from [Ecology and Evolution](https://onlinelibrary.wiley.com/page/journal/20457758/homepage/registeredreports.html) and edited for our purposes
 
 ## Breakdown of Grades for this assessment:
 - 60% registered report with a short (2pg) introduction, methods, and specific statistical methods to match a project in the student's thesis. 
